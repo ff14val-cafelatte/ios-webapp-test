@@ -1,12 +1,13 @@
 // ==UserScript==
 // @name         ロドスト画像サポート Safari検証版
 // @namespace    lodestone-image-support-safari-test
-// @version      0.6
+// @version      0.7
 // @description  既存画像サポートのSafari自動起動検証
 // @match        https://photos.google.com/*
 // @match        https://jp.finalfantasyxiv.com/lodestone/my/image/*
 // @run-at       document-end
 // @grant        none
+// @inject-into  page
 // ==/UserScript==
 
 (()=>{
