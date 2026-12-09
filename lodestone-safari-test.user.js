@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         ロドスト画像サポート Safari検証版
 // @namespace    lodestone-image-support-safari-test
-// @version      0.2
+// @version      0.3
 // @description  既存画像サポートのSafari自動起動検証
 // @match        https://photos.google.com/*
 // @match        https://jp.finalfantasyxiv.com/lodestone/my/image/*
@@ -14,7 +14,7 @@ let started=false;
 function launch(){
  if(started || !document.body) return;
  const google=location.hostname==='photos.google.com';
- if(google && !/\/(album|photo)\//.test(location.pathname)) return;
+ if(google && !/\/(album|photo|share)\//.test(location.pathname)) return;
  if(!google && !location.hash.startsWith('#ld-transfer=')) return;
  started=true;
  clearInterval(watch);
